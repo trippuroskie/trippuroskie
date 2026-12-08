@@ -9,6 +9,7 @@ Builder, lifelong learner, and mountain enthusiast in Salt Lake City, making app
 ### Featured projects
 
 <!-- PROJECTS:START -->
+- ❄️ [snowcast](https://github.com/trippuroskie/snowcast) — Calibrated weekly snowfall forecasts for five Utah ski resorts, scored against SNOTEL · [live ↗](https://snowcast.trippuroskie.com)
 - 🧾 [ReceiptBench](https://github.com/trippuroskie/ReceiptBench) — Benchmark pipeline for LLM receipt OCR and extraction
 - 📚 [docbased](https://github.com/trippuroskie/docbased) — Self-hosted docs search and RAG chat with per-user access (web, MCP, CLI)
 - 🔎 [repo-recall](https://github.com/trippuroskie/repo-recall) — Open-source DeepWiki alternative: chat with your codebase · [live ↗](https://reporecall.com)
