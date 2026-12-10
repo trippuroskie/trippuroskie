@@ -9,7 +9,8 @@ Builder, lifelong learner, and mountain enthusiast in Salt Lake City, making app
 ### Featured projects
 
 <!-- PROJECTS:START -->
-- ✏️ [sketchy-etch](https://github.com/trippuroskie/sketchy-etch) — A one-line drawing toy for AI agents over MCP, and a benchmark of how well seven models draw with it · [live ↗](https://trippuroskie.github.io/sketchy-etch/)
+- 🎛️ [mixlab](https://github.com/trippuroskie/mixlab) — Split songs into stems on your Mac and mix them on two decks, by hand or by an AI agent over MCP
+- ✏️ [sketchy-etch](https://github.com/trippuroskie/sketchy-etch) — One-line drawing toy for AI agents over MCP, plus a 7-model drawing benchmark · [live ↗](https://trippuroskie.github.io/sketchy-etch/)
 - ❄️ [snowcast](https://github.com/trippuroskie/snowcast) — Calibrated weekly snowfall forecasts for five Utah ski resorts, scored against SNOTEL · [live ↗](https://snowcast.trippuroskie.com)
 - 🧾 [ReceiptBench](https://github.com/trippuroskie/ReceiptBench) — Benchmark pipeline for LLM receipt OCR and extraction
 - 📚 [docbased](https://github.com/trippuroskie/docbased) — Self-hosted docs search and RAG chat with per-user access (web, MCP, CLI)

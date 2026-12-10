@@ -9,7 +9,8 @@ const SKIP = new Set([USER]); // the profile repo itself
 // Optional per-repo emoji and description overrides. Repos not listed here
 // get a default emoji and their GitHub description.
 const EXTRA = {
-  'sketchy-etch': { description: 'A one-line drawing toy for AI agents over MCP, and a benchmark of how well seven models draw with it', emoji: '✏️' },
+  mixlab: { description: 'Split songs into stems on your Mac and mix them on two decks, by hand or by an AI agent over MCP', emoji: '🎛️' },
+  'sketchy-etch': { description: 'One-line drawing toy for AI agents over MCP, plus a 7-model drawing benchmark', emoji: '✏️' },
   snowcast: { description: 'Calibrated weekly snowfall forecasts for five Utah ski resorts, scored against SNOTEL', emoji: '❄️' },
   ReceiptBench: { description: 'Benchmark pipeline for LLM receipt OCR and extraction', emoji: '🧾' },
   docbased: { description: 'Self-hosted docs search and RAG chat with per-user access (web, MCP, CLI)', emoji: '📚' },
