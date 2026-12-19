@@ -10,6 +10,8 @@ Builder, lifelong learner, and mountain enthusiast in Salt Lake City, making app
 
 <!-- PROJECTS:START -->
 - ❄️ [snowcast](https://github.com/trippuroskie/snowcast) — Calibrated weekly snowfall forecasts for five Utah ski resorts, scored against SNOTEL · [live ↗](https://snowcast.trippuroskie.com)
+- 🛠️ [artifact-viz](https://github.com/trippuroskie/artifact-viz)
+- 🛠️ [artifact-wordsmith](https://github.com/trippuroskie/artifact-wordsmith)
 - 🎛️ [mixlab](https://github.com/trippuroskie/mixlab) — Split songs into stems on your Mac and mix them on two decks, by hand or by an AI agent over MCP
 - ✏️ [sketchy-etch](https://github.com/trippuroskie/sketchy-etch) — One-line drawing toy for AI agents over MCP, plus a 7-model drawing benchmark · [live ↗](https://trippuroskie.github.io/sketchy-etch/)
 - 🧾 [ReceiptBench](https://github.com/trippuroskie/ReceiptBench) — Benchmark pipeline for LLM receipt OCR and extraction
