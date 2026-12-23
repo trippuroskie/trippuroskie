@@ -10,9 +10,9 @@ Builder, lifelong learner, and mountain enthusiast in Salt Lake City, making app
 
 <!-- PROJECTS:START -->
 - ❄️ [snowcast](https://github.com/trippuroskie/snowcast) — Calibrated weekly snowfall forecasts for five Utah ski resorts, scored against SNOTEL · [live ↗](https://snowcast.trippuroskie.com)
+- 🛠️ [paint-by-numbers](https://github.com/trippuroskie/paint-by-numbers) — Turn any photo into a paint-by-numbers kit: numbered outline, color preview and printable PDF · [live ↗](https://claude.ai/artifact/QsexWTBevetwbZ3WnnPN16)
 - 🛠️ [soccer-vision](https://github.com/trippuroskie/soccer-vision) — Track players and the ball in fixed-camera 6v6 indoor soccer, then explore the match in an interactive dashboard · [live ↗](https://trippuroskie.github.io/soccer-vision/)
 - 🛠️ [artifact-wordsmith](https://github.com/trippuroskie/artifact-wordsmith)
-- 🛠️ [paint-by-numbers](https://github.com/trippuroskie/paint-by-numbers) — Turn any photo into a paint-by-numbers kit: numbered outline, color preview and printable PDF · [live ↗](https://claude.ai/artifact/QsexWTBevetwbZ3WnnPN16)
 - 🛠️ [artifact-viz](https://github.com/trippuroskie/artifact-viz)
 - 🎛️ [mixlab](https://github.com/trippuroskie/mixlab) — Split songs into stems on your Mac and mix them on two decks, by hand or by an AI agent over MCP
 - ✏️ [sketchy-etch](https://github.com/trippuroskie/sketchy-etch) — One-line drawing toy for AI agents over MCP, plus a 7-model drawing benchmark · [live ↗](https://trippuroskie.github.io/sketchy-etch/)
